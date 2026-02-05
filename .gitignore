@@ -1,0 +1,14 @@
+
+# Dependencies
+/node_modules
+/dist
+
+# Env
+.env
+
+# Docker
+.docker-data
+
+# IDE
+.idea
+.vscode
